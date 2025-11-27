@@ -1,0 +1,21 @@
+From f7e04897c0bc79306fae164f5405c523de3809bb Mon Sep 17 00:00:00 2001
+From: INCERTI MATTEO <matteo.incerti.2007@calvino.edu.it>
+Date: Thu, 20 Nov 2025 16:28:49 +0100
+Subject: [PATCH] cc
+
+---
+ README.md.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/README.md.txt b/README.md.txt
+index e61bffe..766d518 100644
+--- a/README.md.txt
++++ b/README.md.txt
+@@ -1 +1 @@
+-Incerti Matteo 5DIT 
+\ No newline at end of file
++Incerti Matteo 5DIT ciao
+\ No newline at end of file
+-- 
+2.51.0.windows.1
+
